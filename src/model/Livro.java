@@ -12,6 +12,10 @@ public class Livro{
     private int quantidadeTotal;
     private int quantidadeDisponivel;
 
+    // Construtor vazio
+    public Livro() {
+    }
+
     public Livro(
         int id, 
         String titulo, 
@@ -43,7 +47,7 @@ public class Livro{
     public int getAnoPublicacao() { return anoPublicacao; }
     public int getQuantidadeTotal() { return quantidadeTotal; }
     public int getQuantidadeDisponivel() { return quantidadeDisponivel; }
-
+    public void setId(int id) { this.id = id; }
     public void setTitulo(String titulo) { this.titulo = titulo; }
     public void setAutor(String autor) { this.autor = autor; }
     public void setEditora(String editora) { this.editora = editora; }
